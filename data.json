@@ -1,0 +1,288 @@
+{
+  "podcasts": [
+    {
+      "id": 1,
+      "title": "Episode 1: Introduction to Resilience",
+      "description": "In this episode, we dive deep into introduction to resilience. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "upload_date": "2025-01-01T10:00:00",
+      "likes": 15,
+      "downloads": 7,
+      "plays": 50
+    },
+    {
+      "id": 2,
+      "title": "Episode 2: Overcoming Adversity",
+      "description": "In this episode, we dive deep into overcoming adversity. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/jNQXAC9IVRw",
+      "upload_date": "2025-01-04T10:00:00",
+      "likes": 17,
+      "downloads": 9,
+      "plays": 57
+    },
+    {
+      "id": 3,
+      "title": "Episode 3: Building Mental Strength",
+      "description": "In this episode, we dive deep into building mental strength. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/9bZkp7q19f0",
+      "upload_date": "2025-01-07T10:00:00",
+      "likes": 20,
+      "downloads": 11,
+      "plays": 64
+    },
+    {
+      "id": 4,
+      "title": "Episode 4: Stories of Hope",
+      "description": "In this episode, we dive deep into stories of hope. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+      "upload_date": "2025-01-10T10:00:00",
+      "likes": 23,
+      "downloads": 13,
+      "plays": 68
+    },
+    {
+      "id": 5,
+      "title": "Episode 5: The Power of Community",
+      "description": "In this episode, we dive deep into the power of community. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/L_jWHffIx5E",
+      "upload_date": "2025-01-13T10:00:00",
+      "likes": 26,
+      "downloads": 15,
+      "plays": 75
+    },
+    {
+      "id": 6,
+      "title": "Episode 6: Finding Your Purpose",
+      "description": "In this episode, we dive deep into finding your purpose. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/YQHsXMglC9A",
+      "upload_date": "2025-01-16T10:00:00",
+      "likes": 29,
+      "downloads": 17,
+      "plays": 80
+    },
+    {
+      "id": 7,
+      "title": "Episode 7: Healing from Trauma",
+      "description": "In this episode, we dive deep into healing from trauma. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/fJ9rUzIMcZQ",
+      "upload_date": "2025-01-19T10:00:00",
+      "likes": 31,
+      "downloads": 18,
+      "plays": 86
+    },
+    {
+      "id": 8,
+      "title": "Episode 8: Self-Care Strategies",
+      "description": "In this episode, we dive deep into self-care strategies. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/ZXsQAXx_ao0",
+      "upload_date": "2025-01-22T10:00:00",
+      "likes": 34,
+      "downloads": 20,
+      "plays": 92
+    },
+    {
+      "id": 9,
+      "title": "Episode 9: Mindfulness Practices",
+      "description": "In this episode, we dive deep into mindfulness practices. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/60ItHLz5WEA",
+      "upload_date": "2025-01-25T10:00:00",
+      "likes": 37,
+      "downloads": 22,
+      "plays": 98
+    },
+    {
+      "id": 10,
+      "title": "Episode 10: Goal Setting Success",
+      "description": "In this episode, we dive deep into goal setting success. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/hT_nvWreIhg",
+      "upload_date": "2025-01-28T10:00:00",
+      "likes": 40,
+      "downloads": 24,
+      "plays": 104
+    },
+    {
+      "id": 11,
+      "title": "Episode 11: Emotional Intelligence",
+      "description": "In this episode, we dive deep into emotional intelligence. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/CevxZvSJLk8",
+      "upload_date": "2025-01-31T10:00:00",
+      "likes": 43,
+      "downloads": 16,
+      "plays": 110
+    },
+    {
+      "id": 12,
+      "title": "Episode 12: Breaking Bad Habits",
+      "description": "In this episode, we dive deep into breaking bad habits. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/UF8uR6Z6KLc",
+      "upload_date": "2025-02-03T10:00:00",
+      "likes": 45,
+      "downloads": 18,
+      "plays": 116
+    },
+    {
+      "id": 13,
+      "title": "Episode 13: Positive Thinking",
+      "description": "In this episode, we dive deep into positive thinking. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/6Dh-RL__uN4",
+      "upload_date": "2025-02-06T10:00:00",
+      "likes": 48,
+      "downloads": 20,
+      "plays": 122
+    },
+    {
+      "id": 14,
+      "title": "Episode 14: Managing Stress",
+      "description": "In this episode, we dive deep into managing stress. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/QH2-TGUlwu4",
+      "upload_date": "2025-02-09T10:00:00",
+      "likes": 51,
+      "downloads": 22,
+      "plays": 128
+    },
+    {
+      "id": 15,
+      "title": "Episode 15: Work-Life Balance",
+      "description": "In this episode, we dive deep into work-life balance. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/nfWlot6h_JM",
+      "upload_date": "2025-02-12T10:00:00",
+      "likes": 54,
+      "downloads": 24,
+      "plays": 134
+    },
+    {
+      "id": 16,
+      "title": "Episode 16: Relationship Building",
+      "description": "In this episode, we dive deep into relationship building. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/oHg5SJYRHA0",
+      "upload_date": "2025-02-15T10:00:00",
+      "likes": 57,
+      "downloads": 26,
+      "plays": 140
+    },
+    {
+      "id": 17,
+      "title": "Episode 17: Confidence Boost",
+      "description": "In this episode, we dive deep into confidence boost. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/OPf0YbXqDm0",
+      "upload_date": "2025-02-18T10:00:00",
+      "likes": 59,
+      "downloads": 27,
+      "plays": 146
+    },
+    {
+      "id": 18,
+      "title": "Episode 18: Fear Management",
+      "description": "In this episode, we dive deep into fear management. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/yER2Vn6K-Zk",
+      "upload_date": "2025-02-21T10:00:00",
+      "likes": 62,
+      "downloads": 29,
+      "plays": 152
+    },
+    {
+      "id": 19,
+      "title": "Episode 19: Life Transitions",
+      "description": "In this episode, we dive deep into life transitions. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/ih2xubMaZWI",
+      "upload_date": "2025-02-24T10:00:00",
+      "likes": 65,
+      "downloads": 31,
+      "plays": 158
+    },
+    {
+      "id": 20,
+      "title": "Episode 20: Personal Growth",
+      "description": "In this episode, we dive deep into personal growth. Learn practical strategies, hear inspiring stories, and discover tools to strengthen your resilience journey.",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/Sv6dMFF_yts",
+      "upload_date": "2025-02-27T10:00:00",
+      "likes": 68,
+      "downloads": 33,
+      "plays": 164
+    }
+  ],
+  "host_info": {
+    "username": "",
+    "password": "",
+    "profile_pic": "",
+    "about": "Welcome to Dawn's Resilience Podcast - A journey of strength, hope, and transformation. We share stories of overcoming adversity, building mental strength, and finding hope in difficult times. With 100 episodes covering topics from mindfulness to personal growth, there's something for everyone on their resilience journey.",
+    "contact": "Email: doc1204@icloud.com | Phone: (480) 383-3093 | Follow us on social media @DawnsResilience"
+  },
+  "settings": {
+    "global_wallpaper": "/static/uploads/wallpapers/133863348027533341.jpg",
+    "welcome_message": "\ud83c\udf05 Welcome to Dawn's Resilience - Where stories inspire strength! \ud83d\udcaa\u2728"
+  },
+  "notifications": [
+    {
+      "id": 1,
+      "message": "New podcast uploaded: Episode 100: Life Reflection",
+      "date": "2025-10-25T10:00:00"
+    },
+    {
+      "id": 2,
+      "message": "New podcast uploaded: Episode 99: Legacy Building",
+      "date": "2025-10-22T10:00:00"
+    },
+    {
+      "id": 3,
+      "message": "New podcast uploaded: Episode 98: Mentorship Value",
+      "date": "2025-10-19T10:00:00"
+    },
+    {
+      "id": 4,
+      "message": "New podcast uploaded: Episode 97: Networking Tips",
+      "date": "2025-10-16T10:00:00"
+    },
+    {
+      "id": 5,
+      "message": "New podcast uploaded: Episode 96: Personal Branding",
+      "date": "2025-10-13T10:00:00"
+    },
+    {
+      "id": 6,
+      "message": "New podcast uploaded: Episode 95: Authentic Self",
+      "date": "2025-10-10T10:00:00"
+    },
+    {
+      "id": 7,
+      "message": "New podcast uploaded: Episode 94: Stage Presence",
+      "date": "2025-10-07T10:00:00"
+    },
+    {
+      "id": 8,
+      "message": "New podcast uploaded: Episode 93: Performance Anxiety",
+      "date": "2025-10-04T10:00:00"
+    },
+    {
+      "id": 9,
+      "message": "New podcast uploaded: Episode 92: Storytelling Art",
+      "date": "2025-10-01T10:00:00"
+    },
+    {
+      "id": 10,
+      "message": "New podcast uploaded: Episode 91: Writing Skills",
+      "date": "2025-09-28T10:00:00"
+    }
+  ],
+  "followers": []
+}
